@@ -1,0 +1,3 @@
+Protected redirect and customer ParcelCard verified in Edge.
+No AgentPanel script requested before opening /agent.
+Agent script requested on navigation under 3G throttling: http://127.0.0.1:4179/assets/AgentPanel-1LvYzBGH.js
