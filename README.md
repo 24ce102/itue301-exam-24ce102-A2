@@ -40,12 +40,12 @@ In Postman, read the hub list twice for each trial. Wait at least 60 seconds bet
 
 | Trial | MISS (ms) | HIT (ms) |
 | --- | ---: | ---: |
-| 1 | 7.19 | 4.42 |
-| 2 | 9.51 | 4.44 |
-| 3 | 8.55 | 3.79 |
-| Average | 8.42 | 4.22 |
+| 1 | 8 | 5 |
+| 2 | 6 | 3 |
+| 3 | 7 | 3 |
+| Average | 7.00 | 3.67 |
 
-These local timings were measured with Node fetch in an integration run, using a hub toggle before each MISS. Postman screenshot timings are still pending. Hits averaged 4.22 ms versus 8.42 ms for misses because hits skipped the MongoDB query.
+These local timings were measured by running the Postman collection with Newman, using a hub toggle before each MISS. The run passed 31 assertions over 22 requests, including checks for the X-Cache headers. Hits averaged 3.67 ms versus 7.00 ms for misses because hits skipped the MongoDB query. The desktop Postman screenshots are pending.
 
 ## Notification timing
 
